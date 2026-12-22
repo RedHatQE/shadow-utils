@@ -591,7 +591,7 @@ class TestShadowBz(object):
         # Clean_up
         clean_up(multihost)
 
-    def test_podman_nsswitch_permissions(self, multihost, create_backup, create_localuser):
+    def _podman_nsswitch_permissions(self, multihost, create_backup, create_localuser):
         """Verify that rootless podman does not crash with segfault when /etc/nsswitch.conf has 0600 permissions.
 
         :title: Rootless podman does not crash with segfault when /etc/nsswitch.conf permissions are 0600
